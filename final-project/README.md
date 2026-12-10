@@ -87,7 +87,7 @@ Libraries used: FastLED, Servo
 
 **Photos of the process**
 
-![Process photo](media/process-1.jpg)
+![Process photo](media/20261209_193944.jpg)
 
 **Photos of the result**
 
