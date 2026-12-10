@@ -83,7 +83,7 @@ Libraries used: FastLED, Servo
 
 **Final video**
 
-(media/VID-20261209-WA0021.mp4)
+!(media/VID-20261209-WA0021.mp4)
 
 **Photos of the process**
 
