@@ -34,22 +34,22 @@ _Need something that is not on the list? Ask your teacher in session 7 or 8. Lis
 
 ## 1. The idea
 
-- **Description:** _What is it, who is it for, and why is it fun to touch or use? (one short paragraph)_
+- **Description:** _What is it, who is it for, and why is it fun to touch or use? (one short paragraph)_ És un robot que serveix com a entreteniment. No fa res massa útil però sí que et saluda i et respon a certes preguntes responent amb un to aleatori, per tal que puguis interpretar una resposta (com si fos una bola 8 d'aquelles que contesten preguntes de si o no). Està dirigit a qualsevol edat, ja que fins i tot els adults poden divertir-se preguntant-li coses, però sobretot està dirigit a nens més aviat petits.
 - **Objectives:**
-  1. _…_
-  2. _…_
-  3. _…_
+  1. _Fer que sigui funcional_
+  2. _Fer que sigui divertit_
+  3. _Intentar que sigui intuïtiu i agradable de veure_
 
 **Interaction**
 
 | The person… | The object senses… | The object answers with… |
 | --- | --- | --- |
-| _presses / moves / approaches…_ | _button / distance / LDR / RFID…_ | _light / sound / movement…_ |
+| _s'apropa_ | _quan el client s'apropa_ | _moviment del braç_ |
 
 ## 2. The build
 
 **Code (commented):** [`project/project.ino`](project/project.ino)
-Libraries used: _e.g. FastLED, Servo, MFRC522_
+Libraries used: _FastLED, Servo_
 
 **Schematic** (by hand, Tinkercad Circuits or Fritzing)
 
@@ -60,7 +60,19 @@ Libraries used: _e.g. FastLED, Servo, MFRC522_
 | Component / material | Quantity | Notes |
 | --- | --- | --- |
 | Arduino Uno | 1 | |
-| | | |
+| Sensor d'ultraso | 1 | |
+| Buzzer | 1 | |
+| Micròfon | 1 | |
+| Gelatina blava | 1 | |
+| Cartulina blava | 1 | |
+| Cartulina verda | 1 | |
+| Tira de LEDs | 1 | |
+| Alimentació externa | 1 | |
+| Servo motor | 1 | |
+| Robot imprès en 3D | 1 | Fet per nosaltres |
+| Braç del robot en 3D | 1 | Fet per nosaltres |
+| Peus del robot en 3D | 1 | Fet per nosaltres |
+| Suport per Arduino Uno i Protoboard en 3D | 1 | |
 | _Enclosure materials, 3D printed parts…_ | | |
 
 **Power:** _USB / battery / adapter, and why._
