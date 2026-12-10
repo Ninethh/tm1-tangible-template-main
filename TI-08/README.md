@@ -39,7 +39,7 @@ _List every component and material you used._
 
 ## Photo
 
-![Pitch your final idea: photo](media/photo-1.jpg)
+![Pitch your final idea: photo](media/cartell_robby.jpg)
 
 _More photos? Add them to `media/` and copy the line above with the new file name (`photo-2.jpg`, …)._
 
@@ -54,8 +54,8 @@ _Edit this file on github.com and drag your `.mp4` (under 10 MB) here, or paste 
 ## Our idea
 
 - **Name:** _ROBBY_
-- **Description:** _…_
-- **Objectives:** _…_
+- **Description:** _És un robot que serveix com a entreteniment. No fa res massa útil però sí que et saluda i et respon a certes preguntes responent amb un to aleatori, per tal que puguis interpretar una resposta (com si fos una bola 8 d'aquelles que contesten preguntes de si o no). Està dirigit a qualsevol edat, ja que fins i tot els adults poden divertir-se preguntant-li coses, però sobretot està dirigit a nens més aviat petits._
+- **Objectives:** _fer que sigui funcional, fer que sigui divertit, intentar que sigui intuïtiu i agradable de veure_
 - **Input → logic → output:** _…_
 - **Biggest risk:** _La caixa i com integrar totes les parts dins de la caixa_
 - **Parts to 3D print:** _Tota la estructura corporal_
