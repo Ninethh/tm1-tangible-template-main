@@ -25,7 +25,7 @@ One A3 poster and a 2-minute pitch of the playful tangible prototype you will bu
 
 ## What we built
 
-_Hem construit un robot _
+_Hem construit un robot de entreteniment, que consisteix en saludar a la persona i contestar en el llenguatge propi a les preguntes que li fan._
 
 ## Materials
 
@@ -41,11 +41,9 @@ _List every component and material you used._
 
 ![Pitch your final idea: photo](media/cartell_robby.jpg)
 
-_More photos? Add them to `media/` and copy the line above with the new file name (`photo-2.jpg`, …)._
-
 ## Video
 
-_Edit this file on github.com and drag your `.mp4` (under 10 MB) here, or paste an unlisted YouTube link._
+_https://github.com/user-attachments/assets/23176692-d4aa-44b7-8dd6-ab2e53d52911_
 
 ## Code
 
@@ -62,7 +60,7 @@ _Edit this file on github.com and drag your `.mp4` (under 10 MB) here, or paste 
 
 ## Feedback from the pitch
 
-_What did your teacher and classmates say? What will you change?_
+_Majotariament, les respostes que ens donaven els companys es basaven en la estructura del projecte_
 
 ## Problems and fixes
 
