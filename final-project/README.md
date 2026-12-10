@@ -64,6 +64,7 @@ Libraries used: FastLED, Servo
 | Sensor d'ultraso | 1 | |
 | Buzzer | 1 | |
 | Micròfon | 1 | |
+| Condensador | 1 | |
 | Gelatina blava | 1 | |
 | Cartulina blava | 1 | |
 | Cartulina verda | 1 | |
