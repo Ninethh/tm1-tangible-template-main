@@ -1,6 +1,6 @@
 # Final project
 
-**Project name:** _…_
+**Project name:** ROBBY
 **Team:**  Laia Formiga, Nineth Lagos, Pau Pujadas i Ivanna Yakubiak.
 
 Collect everything here from session 7 onwards. At the end you only put it together.
@@ -76,9 +76,8 @@ Libraries used: FastLED, Servo
 | Braç del robot en 3D | 1 | Fet per nosaltres |
 | Peus del robot en 3D | 1 | Fet per nosaltres |
 | Suport per Arduino Uno i Protoboard en 3D | 1 | |
-| _Enclosure materials, 3D printed parts…_ | | |
 
-**Power:** _USB per donar energia al Arduino i bateria externa per sonar energia als leds._
+**Power:** USB per donar energia al Arduino i bateria externa per sonar energia als leds.
 
 ## 3. The proof
 
@@ -104,8 +103,6 @@ https://github.com/user-attachments/assets/e5e99094-477c-4cfa-9192-16373bc05c65
 
 
 ## 4. Demo day
-
-_What did visitors do? Where did they hesitate? What did the review cards say? (Details in [session 10](../TI-10/README.md).)_
 
 Va costar que funcionés el fet que només quan s'apropessi la gent, saludés perquè quan es movien massa, el sensor detectava com si fos la distància màxima i anava malament.
 
