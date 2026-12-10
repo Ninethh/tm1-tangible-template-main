@@ -12,10 +12,10 @@ One A3 poster and a 2-minute pitch of the playful tangible prototype you will bu
 
 **Must have** (tick each box when it works: edit this file and change `[ ]` to `[x]`)
 
-- [ ] Name and a short description
-- [ ] 2–3 objectives
-- [ ] Sketch: input → logic → output
-- [ ] Materials list and build sketch
+- [x] Name and a short description
+- [x] 2–3 objectives
+- [x] Sketch: input → logic → output
+- [x] Materials list and build sketch
 
 **Hand in by 11:30**
 
@@ -25,7 +25,7 @@ One A3 poster and a 2-minute pitch of the playful tangible prototype you will bu
 
 ## What we built
 
-_Two or three sentences: what does it do, who is it for, and how does a person interact with it?_
+_Hem construit un robot _
 
 ## Materials
 
@@ -53,12 +53,12 @@ _Edit this file on github.com and drag your `.mp4` (under 10 MB) here, or paste 
 
 ## Our idea
 
-- **Name:** _…_
+- **Name:** _ROBBY_
 - **Description:** _…_
 - **Objectives:** _…_
 - **Input → logic → output:** _…_
-- **Biggest risk:** _…_
-- **Parts to 3D print:** _…_
+- **Biggest risk:** _La caixa i com integrar totes les parts dins de la caixa_
+- **Parts to 3D print:** _Tota la estructura corporal_
 
 ## Feedback from the pitch
 
@@ -66,12 +66,8 @@ _What did your teacher and classmates say? What will you change?_
 
 ## Problems and fixes
 
-_One thing that went wrong and what you did about it._
-
-## Going further
-
-_Did you try the “going further” idea from the slide? What happened?_
+_Una de les problemes més greus que hem tingut ha sigut la tira de leds, que no funcionava amb el codi proposat, encara que hem canviat els leds pels uns altres proposades per Adelina, tampoc funciona. Una de les solucions que hem tingut va ser tornar als leds inicials que utilitzavem sempre en les sessions de classe._
 
 ## Use of AI
 
-_Where did you use AI today (explaining an error, ideas, reviewing…)? What did you change or check yourselves?_
+_Vam utilitzar la IA per veure que podria estar fallant amb els leds, res del que proposava - funcionó, només canviar la tira de leds._
