@@ -87,7 +87,6 @@ https://github.com/user-attachments/assets/e5e99094-477c-4cfa-9192-16373bc05c65
 
 **Photos of the process**
 
-![Process photo](media/20261209_193944.jpg)
 ![Process photo](media/20261209_193925.jpg)
 ![Process photo](media/20261209_193923.jpg)
 ![Process photo](media/20261209_193919.jpg)
@@ -99,7 +98,7 @@ https://github.com/user-attachments/assets/e5e99094-477c-4cfa-9192-16373bc05c65
 
 **Photos of the result**
 
-![Final result](media/result-1.jpg)
+![Process photo](media/20261209_193944.jpg)
 
 ## 4. Demo day
 
