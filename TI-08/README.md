@@ -29,13 +29,24 @@ _Hem construit un robot de entreteniment, que consisteix en saludar a la persona
 
 ## Materials
 
-_List every component and material you used._
-
 | Component / material | Quantity | Notes |
 | --- | --- | --- |
 | Arduino Uno | 1 | |
-| | | |
-| | | |
+| Sensor d'ultraso | 1 | |
+| Buzzer | 1 | |
+| Micròfon | 1 | |
+| Gelatina blava | 1 | |
+| Cartulina blava | 1 | |
+| Cartulina verda | 1 | |
+| Tira de LEDs | 1 | |
+| Alimentació externa | 1 | |
+| Servo motor | 1 | |
+| Cables | 23 | |
+| Robot imprès en 3D | 1 | Fet per nosaltres |
+| Braç del robot en 3D | 1 | Fet per nosaltres |
+| Peus del robot en 3D | 1 | Fet per nosaltres |
+| Suport per Arduino Uno i Protoboard en 3D | 1 | |
+| _Enclosure materials, 3D printed parts…_ | | |
 
 ## Photo
 
@@ -43,11 +54,7 @@ _List every component and material you used._
 
 ## Video
 
-_
-
 https://github.com/user-attachments/assets/d1a3c147-c7d8-4957-ae70-ac06498cd81f
-_
-
 
 ## Code
 
