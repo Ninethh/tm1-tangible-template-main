@@ -23,15 +23,18 @@ Your object on show for an hour. Visitors use it without help; you watch, film a
 - Your notes (in this README)
   Notes:
   -Els visitors no tenien clar què havien de fer o com funcionava.
-  -Els resultava un robot 
+  -Els resultava un robot que funcionava per atraure a la gent.
+  -El disseny i la estètica els hi agradava.
+  -Per moments no sabien com continuar interectuant. 
+  
 - Then complete the [final project](../final-project/README.md)
 
 ---
 
 ## What we built
 
-_Two or three sentences: what does it do, who is it for, and how does a person interact with it?_
-
+Robby es un robot fet per nens. És un robot que mou el seu braç i respón amb sons depenen de que tan alt li parles. Respón amb sons més
+positius o negatius de forma que et pot donar una resposta de forma aleatoria. 
 ## Materials
 
 _List every component and material you used._
@@ -44,7 +47,7 @@ _List every component and material you used._
 
 ## Photo
 
-![Public demo: photo](media/photo-1.jpg)
+![Public demo: photo](foto_robby.jpg)
 
 _More photos? Add them to `media/` and copy the line above with the new file name (`photo-2.jpg`, …)._
 
