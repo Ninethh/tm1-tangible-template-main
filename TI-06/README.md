@@ -8,7 +8,7 @@
 
 ## Challenge: Physical gauge
 
-Build an analog dial, like an old pressure gauge, whose needle shows something a sensor measures: light, distance, noise, knocks, temperature.
+(Demà a la tarda ho faig que ara no tinc la llibreta que me l'he deixat i ens va quedar aquest readme sense guardar) Build an analog dial, like an old pressure gauge, whose needle shows something a sensor measures: light, distance, noise, knocks, temperature.
 
 **Must have** (tick each box when it works: edit this file and change `[ ]` to `[x]`)
 
@@ -26,6 +26,7 @@ Build an analog dial, like an old pressure gauge, whose needle shows something a
 
 ## What we built
 
+(Demà a la tarda ho faig que ara no tinc la llibreta que me l'he deixat i ens va quedar aquest readme sense guardar)
 _Two or three sentences: what does it do, who is it for, and how does a person interact with it?_
 
 ## Materials
