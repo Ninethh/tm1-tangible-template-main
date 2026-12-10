@@ -83,11 +83,19 @@ Libraries used: FastLED, Servo
 
 **Final video**
 
-!(media/VID-20261209-WA0021.mp4)
+https://github.com/user-attachments/assets/e5e99094-477c-4cfa-9192-16373bc05c65
 
 **Photos of the process**
 
 ![Process photo](media/20261209_193944.jpg)
+![Process photo](media/20261209_193925.jpg)
+![Process photo](media/20261209_193923.jpg)
+![Process photo](media/20261209_193919.jpg)
+![Process photo](media/20261209_145701.jpg)
+![Process photo](media/20261209_145657.jpg)
+![Process photo](media/20261209_145655.jpg)
+![Process photo](media/20261209_145649.jpg)
+
 
 **Photos of the result**
 
