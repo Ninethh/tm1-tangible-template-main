@@ -100,6 +100,7 @@ https://github.com/user-attachments/assets/e5e99094-477c-4cfa-9192-16373bc05c65
 
 ![Process photo](media/20261209_193944.jpg)
 
+
 ## 4. Demo day
 
 _What did visitors do? Where did they hesitate? What did the review cards say? (Details in [session 10](../TI-10/README.md).)_
