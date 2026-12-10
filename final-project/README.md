@@ -99,6 +99,7 @@ https://github.com/user-attachments/assets/e5e99094-477c-4cfa-9192-16373bc05c65
 **Photos of the result**
 
 ![Process photo](media/20261209_193944.jpg)
+![Process photo](media/IMG-20261210-WA0021.jpg)
 
 
 ## 4. Demo day
