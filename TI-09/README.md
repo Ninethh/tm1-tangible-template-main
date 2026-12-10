@@ -27,7 +27,7 @@ Your project’s core interaction works inside a first version of its object.
 
 ## What we built
 
-_Two or three sentences: what does it do, who is it for, and how does a person interact with it?_
+_Hem construit un robot de entreteniment, que consisteix en saludar a la persona i contestar en el llenguatge propi a les preguntes que li fan._
 
 ## Materials
 
@@ -52,7 +52,11 @@ _Two or three sentences: what does it do, who is it for, and how does a person i
 
 ## Photo
 
-![Production milestone: photo](media/robby01.jpg)
+![Production milestone: photo](media/robby01.jpeg)
+
+## Scheme
+
+![Production milestone: photo](media/scheme.jpeg)
 
 ## Video
 
@@ -74,4 +78,5 @@ _En principi no, ja què la caixa va sobre tot el circuit._
 ## Problems and fixes
 
 _Les solucions han sigut el superglue, cel·lo i res més._
+
 
