@@ -27,7 +27,7 @@ Your project’s core interaction works inside a first version of its object.
 
 ## What we built
 
-_Hem construit un robot de entreteniment, que consisteix en saludar a la persona i contestar en el llenguatge propi a les preguntes que li fan._
+Hem construit un robot de entreteniment, que consisteix en saludar a la persona i contestar en el llenguatge propi a les preguntes que li fan.
 
 ## Materials
 
@@ -63,19 +63,19 @@ https://github.com/user-attachments/assets/efefec91-e059-4f19-928f-7df3331f31a9
 
 ## Code
 
-- _No sketch this session. Project code lives in [`final-project/project/`](../final-project/project/)._
+- No sketch this session. Project code lives in [`final-project/project/`](../final-project/project/).
 
 ## Shake test
 
-_En principi no, ja què la caixa va sobre tot el circuit._
+En principi no, ja què la caixa va sobre tot el circuit.
 
 ## Still missing
 
-- [ ] _Com afegir el servo i el braç perquè s'aguanti_
-- [ ] _Com integrar els leds a dins del cos_
+- [ ] Com afegir el servo i el braç perquè s'aguanti.
+- [ ] Com integrar els leds a dins del cos.
 
 ## Problems and fixes
 
-_Les solucions han sigut el superglue, cel·lo i res més._
+Les solucions han sigut el superglue, cel·lo i res més.
 
 
