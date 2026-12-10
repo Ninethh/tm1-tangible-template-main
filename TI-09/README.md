@@ -12,10 +12,10 @@ Your project’s core interaction works inside a first version of its object.
 
 **Must have** (tick each box when it works: edit this file and change `[ ]` to `[x]`)
 
-- [ ] Main input → logic → output working
-- [ ] Tidy breadboard fixed inside the object
-- [ ] 3D part sent, or a cardboard version
-- [ ] Runs from its final power source
+- [x] Main input → logic → output working
+- [x] Tidy breadboard fixed inside the object
+- [x] 3D part sent, or a cardboard version
+- [x] Runs from its final power source
 
 **Hand in by 11:30**
 
@@ -31,23 +31,32 @@ _Two or three sentences: what does it do, who is it for, and how does a person i
 
 ## Materials
 
-_List every component and material you used._
-
 | Component / material | Quantity | Notes |
 | --- | --- | --- |
 | Arduino Uno | 1 | |
-| | | |
-| | | |
+| Sensor d'ultraso | 1 | |
+| Buzzer | 1 | |
+| Micròfon | 1 | |
+| Gelatina blava | 1 | |
+| Cartulina blava | 1 | |
+| Cartulina verda | 1 | |
+| Tira de LEDs | 1 | |
+| Alimentació externa | 1 | |
+| Servo motor | 1 | |
+| Cables | 23 | |
+| Robot imprès en 3D | 1 | Fet per nosaltres |
+| Braç del robot en 3D | 1 | Fet per nosaltres |
+| Peus del robot en 3D | 1 | Fet per nosaltres |
+| Suport per Arduino Uno i Protoboard en 3D | 1 | |
+| _Enclosure materials, 3D printed parts…_ | | |
 
 ## Photo
 
-![Production milestone: photo](media/photo-1.jpg)
-
-_More photos? Add them to `media/` and copy the line above with the new file name (`photo-2.jpg`, …)._
+![Production milestone: photo](media/robby01.jpg)
 
 ## Video
 
-_Edit this file on github.com and drag your `.mp4` (under 10 MB) here, or paste an unlisted YouTube link._
+https://github.com/user-attachments/assets/efefec91-e059-4f19-928f-7df3331f31a9
 
 ## Code
 
@@ -55,21 +64,14 @@ _Edit this file on github.com and drag your `.mp4` (under 10 MB) here, or paste 
 
 ## Shake test
 
-_Did it survive being picked up and moved? What came loose?_
+_En principi no, ja què la caixa va sobre tot el circuit._
 
 ## Still missing
 
-- [ ] _…_
-- [ ] _…_
+- [ ] _Com afegir el servo i el braç perquè s'aguanti_
+- [ ] _Com integrar els leds a dins del cos_
 
 ## Problems and fixes
 
-_One thing that went wrong and what you did about it._
+_Les solucions han sigut el superglue, cel·lo i res més._
 
-## Going further
-
-_Did you try the “going further” idea from the slide? What happened?_
-
-## Use of AI
-
-_Where did you use AI today (explaining an error, ideas, reviewing…)? What did you change or check yourselves?_
