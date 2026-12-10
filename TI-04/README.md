@@ -15,7 +15,7 @@ Make an object that greets, guides and thanks its user with light. Start from yo
 - [x] An idle light that invites a touch
 - [x] A different light for each state
 - [x] One animation made with `EVERY_N_MILLISECONDS`
-- [ ] LEDs diffused, never bare
+- [X] LEDs diffused, never bare
 
 **Hand in by 11:30**
 
