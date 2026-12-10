@@ -83,7 +83,7 @@ Libraries used: FastLED, Servo
 
 **Final video**
 
-_Drag your `.mp4` (under 10 MB) here while editing on github.com, or paste an unlisted YouTube link._
+(media/VID-20261209-WA0021.mp4)
 
 **Photos of the process**
 
