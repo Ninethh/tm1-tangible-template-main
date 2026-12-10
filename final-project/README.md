@@ -36,20 +36,21 @@ _Need something that is not on the list? Ask your teacher in session 7 or 8. Lis
 
 - **Description:** _What is it, who is it for, and why is it fun to touch or use? (one short paragraph)_ És un robot que serveix com a entreteniment. No fa res massa útil però sí que et saluda i et respon a certes preguntes responent amb un to aleatori, per tal que puguis interpretar una resposta (com si fos una bola 8 d'aquelles que contesten preguntes de si o no). Està dirigit a qualsevol edat, ja que fins i tot els adults poden divertir-se preguntant-li coses, però sobretot està dirigit a nens més aviat petits.
 - **Objectives:**
-  1. _Fer que sigui funcional_
-  2. _Fer que sigui divertit_
-  3. _Intentar que sigui intuïtiu i agradable de veure_
+  1. Fer que sigui funcional
+  2. Fer que sigui divertit
+  3. Intentar que sigui intuïtiu i agradable de veure
 
 **Interaction**
 
 | The person… | The object senses… | The object answers with… |
 | --- | --- | --- |
-| _s'apropa_ | _quan el client s'apropa_ | _moviment del braç_ |
+| s'apropa | quan el client s'apropa | moviment del braç |
+| parla | el so | resposta amb so |
 
 ## 2. The build
 
 **Code (commented):** [`project/project.ino`](project/project.ino)
-Libraries used: _FastLED, Servo_
+Libraries used: FastLED, Servo
 
 **Schematic** (by hand, Tinkercad Circuits or Fritzing)
 
@@ -69,13 +70,14 @@ Libraries used: _FastLED, Servo_
 | Tira de LEDs | 1 | |
 | Alimentació externa | 1 | |
 | Servo motor | 1 | |
+| Cables | 23 | |
 | Robot imprès en 3D | 1 | Fet per nosaltres |
 | Braç del robot en 3D | 1 | Fet per nosaltres |
 | Peus del robot en 3D | 1 | Fet per nosaltres |
 | Suport per Arduino Uno i Protoboard en 3D | 1 | |
 | _Enclosure materials, 3D printed parts…_ | | |
 
-**Power:** _USB / battery / adapter, and why._
+**Power:** _USB per donar energia al Arduino i bateria externa per sonar energia als leds._
 
 ## 3. The proof
 
@@ -95,12 +97,14 @@ _Drag your `.mp4` (under 10 MB) here while editing on github.com, or paste an un
 
 _What did visitors do? Where did they hesitate? What did the review cards say? (Details in [session 10](../TI-10/README.md).)_
 
+Va costar que funcionés el fet que només quan s'apropessi la gent, saludés perquè quan es movien massa, el sensor detectava com si fos la distància màxima i anava malament.
+
 ## 5. Reflection
 
-- **What works well:** _…_
-- **What we would improve:** _…_
-- **What I learnt:** _…_
+- **What works well:** La resposta del robot amb el buzzer quan la gent li parla.
+- **What we would improve:** El fet de la detecció amb el sensor de ultraso.
+- **What I learnt:** Buscar una bona estructura/tapa pels cables, utilitzar el material didàctic per fer una obra final i el sensor de ultraso ha de tenir una solució al problema de detecció sobtada de la llunyania.
 
 ## 6. Use of AI
 
-_Where did you use AI in the project, and what is your own work?_
+L'hem utilitzat sobretot per trobar errors amb el codi, també els leds (que ens han portat bastants problemes) i algunes qüestions de logistica del codi, ordre i correccions.
