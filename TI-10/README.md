@@ -12,15 +12,18 @@ Your object on show for an hour. Visitors use it without help; you watch, film a
 
 **Must have** (tick each box when it works: edit this file and change `[ ]` to `[x]`)
 
-- [ ] Working for the whole round
-- [ ] Resets itself, no maker touching it
-- [ ] Film at least three visitors
-- [ ] Note every hesitation you see
+- [x] Working for the whole round
+- [x] Resets itself, no maker touching it
+- [x] Film at least three visitors
+- [x] Note every hesitation you see
 
 **Hand in by 11:30**
 
 - Videos of visitors
 - Your notes (in this README)
+  Notes:
+  -Els visitors no tenien clar què havien de fer o com funcionava.
+  -Els resultava un robot 
 - Then complete the [final project](../final-project/README.md)
 
 ---
