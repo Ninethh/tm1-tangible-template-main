@@ -48,7 +48,6 @@ _Hem construit un robot de entreteniment, que consisteix en saludar a la persona
 | Braç del robot en 3D | 1 | Fet per nosaltres |
 | Peus del robot en 3D | 1 | Fet per nosaltres |
 | Suport per Arduino Uno i Protoboard en 3D | 1 | |
-| _Enclosure materials, 3D printed parts…_ | | |
 
 ## Photo
 
