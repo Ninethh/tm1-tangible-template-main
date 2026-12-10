@@ -77,5 +77,6 @@ En principi no, ja què la caixa va sobre tot el circuit.
 ## Problems and fixes
 
 Les solucions han sigut el superglue, cel·lo i res més.
+També ens va passar que ens costava la lògica dels leds, ja que tots els grounds s'havien de tocar i no hi vam contar en aquell.
 
 
