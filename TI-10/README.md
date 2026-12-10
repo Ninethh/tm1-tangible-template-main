@@ -37,13 +37,23 @@ Robby es un robot fet per nens. És un robot que mou el seu braç i respón amb 
 positius o negatius de forma que et pot donar una resposta de forma aleatoria. 
 ## Materials
 
-_List every component and material you used._
+
 
 | Component / material | Quantity | Notes |
-| --- | --- | --- |
-| Arduino Uno | 1 | |
-| | | |
-| | | |
+| --- | --- | --- 
+| Arduino Uno | 1 | 
+| Sensor d'ultraso| 1 | 
+| Buzzer| 1 |
+| Micròfon| 1 |
+| Tira de LEDs| 1 |
+| Alimentació externa| 1 |
+| Servo motor | 1 |
+| Cables | 1 |
+| Robot imprés en 3D | 1 | Fet per nosaltres
+| Braç de robot imprés en 3D | 1 | Fet per nosaltres
+| Peus de robot imprés en 3D | 1 | Fet per nosaltres 
+| Suport per Arduino Uno i Protoboard en 3D | 1 |
+
 
 ## Photo
 
@@ -63,22 +73,29 @@ _Edit this file on github.com and drag your `.mp4` (under 10 MB) here, or paste 
 
 | Visitor | What they did | Where they hesitated |
 | --- | --- | --- |
-| 1 | | |
-| 2 | | |
-| 3 | | |
+| 1 | S'han apropat i han parlat amb l'objecte igual que interectuat amb el robot de diferents formes com tocant-lo. | No sabien quant esperar per una resposta.|
+| 2 | S'ha apropat per parlar-li. | No enten com funciona, que tan apropar-se o quan rebrà una resposta.|
+| 3 | S'han apropat i han parlat amb l'objecte igual que interectuat amb el robot de diferents formes com tocant-lo. | Pensava que parlaria com a tal i no es comunicaria per sons. |
+| 4 | S'han apropat i han parlat amb l'objecte igual que interectuat amb el robot de diferents formes com tocant-lo. | Pensava que s'escolaria més alt.|
 
 ## Review cards
 
-_Summarise the feedback: what people liked, what they would change._
+Bastantes persones no entenien que havien de fer o com apropar-se. Segurament hauriem hagut de deixar més clar amb un cartell o algún indicador com iniciar a comunicar-se amb el robot. 
+En ocasions al apropar-se en Robby movia el braç com se li indicava, però les persones al meure's bastant havien d'esperar que parés per poder escoltar altres interaccions. 
+També alguns s'esperaven que parlés en català. 
+Algunes persones no escoltaven les interaccions, tot i el buzzer estar al màxim so. 
 
 ## Problems and fixes
 
-_One thing that went wrong and what you did about it._
+Al principi el robot no parava de moure el braç i ens haviem d'apropar excesivament. Amb el mateix codi vam cambiar les distàncies i ho vam poder fer més pràctic. Tot i que no entenia a vegades quan hi havia roba molt aprop.
+Vam calcular malament les mesures de la caixa perquè no vam tindre en compte tot el cablejat que acompanyaria el projecte. Ho hem solucionat tapant els cables amb gelatina blava. 
+El cablejat en ocasions es movia molt i a vegades no s'agafava bé a l'arduino. Ha estat fàcil de solucionar perquè era simplement col·locar-ho.
+
 
 ## Going further
 
-_Did you try the “going further” idea from the slide? What happened?_
+No.
 
 ## Use of AI
 
-_Where did you use AI today (explaining an error, ideas, reviewing…)? What did you change or check yourselves?_
+Hem utilitzat la IA per corretgir el codi, buscar com fer certs sons i entendre de forma general com fer funcionar la codificació. 
